@@ -1,1 +1,0 @@
-# Nithani-swathi-resume
